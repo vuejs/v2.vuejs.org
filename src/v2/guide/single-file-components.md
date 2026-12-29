@@ -50,6 +50,8 @@ Even if you don't like the idea of Single-File Components, you can still leverag
 <style src="./my-component.css"></style>
 ```
 
+Here, `src` is part of the `.vue` file format. At build time, a tool such as `vue-loader` resolves `./my-component.css` relative to the component file. In a plain HTML page, use `<link rel="stylesheet" href="./my-component.css">` to load an external stylesheet.
+
 ## Getting Started
 
 ### Example Sandbox
