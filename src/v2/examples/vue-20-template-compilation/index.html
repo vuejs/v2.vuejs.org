@@ -54,9 +54,7 @@
             }
 
             try {
-              var result = Vue.compile(
-                this.templateText.replace(/\s{2,}/g, "")
-              );
+              var result = Vue.compile(this.templateText);
 
               return {
                 render: this.formatFunction(result.render),
