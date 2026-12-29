@@ -587,6 +587,8 @@ type: api
   }
   ```
 
+  If you're using `Vue.extend` with TypeScript, Vue 2's type declarations expect a getter with no arguments. Use a method such as `aDouble(): number { return this.a * 2 }` to access the instance through `this`. See [Annotating Return Types](../guide/typescript.html#Annotating-Return-Types).
+
   Computed properties are cached, and only re-computed on reactive dependency changes. Note that if a certain dependency is out of the instance's scope (i.e. not reactive), the computed property will __not__ be updated.
 
 - **Example:**
