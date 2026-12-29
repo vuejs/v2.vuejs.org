@@ -191,7 +191,7 @@ new Vue({
 
 ### CSS Animations
 
-CSS animations are applied in the same way as CSS transitions, the difference being that `v-enter` is not removed immediately after the element is inserted, but on an `animationend` event.
+CSS animations use the same transition classes as CSS transitions. In the example below, Vue replaces `bounce-enter` with `bounce-enter-to` one frame after inserting the element. The `bounce-enter-active` class stays on the element for the entire animation, so that's where we define the animation.
 
 Here's an example, omitting prefixed CSS rules for the sake of brevity:
 
